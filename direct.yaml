@@ -3,6 +3,7 @@ payload:
   - DOMAIN-SUFFIX,lyserver.xyz
   - DOMAIN-SUFFIX,sunketems.com
   - DOMAIN-SUFFIX,seagm.com
+  - DOMAIN-SUFFIX,ueenergysolution.com
 
   # 指定 API
   - DOMAIN,lyserver.xyz
